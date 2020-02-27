@@ -20,6 +20,9 @@ int main()
 ------ every programmer should know memset!
 ~~~
 
+#### 참고
+https://modoocode.com/104<br>
+https://www.unix.com/man-page/mojave/3/memset/
 
 
 
