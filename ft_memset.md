@@ -1,4 +1,4 @@
-## memset(void *b, int c, size_t len);
+## void *memset(void *b, int c, size_t len);
 b포인터 위치에 값 c를 길이 len 만큼 채움
 
 ### 예시
