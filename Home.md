@@ -2,4 +2,26 @@
 
 * [ft_memset](https://github.com/stevenkim18/Libft/wiki/ft_memset)
 * [ft_bzero](https://github.com/stevenkim18/Libft/wiki/ft_bzero)
+* memcpy
+* memccpy
+* memmove
+* memchr
+* memcmp
+* strlen
+* strlcpy
+* strlcat
+* strchr
+* strrchr
+* strnstr
+* strncmp
+* atoi
+* isalpha
+* isdigit
+* isalnum
+* isascii
+* isprint
+* toupper
+* tolower
 
+* calloc
+* strdup
