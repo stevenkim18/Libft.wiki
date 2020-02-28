@@ -2,7 +2,7 @@
 
 * [ft_memset](https://github.com/stevenkim18/Libft/wiki/ft_memset)
 * [ft_bzero](https://github.com/stevenkim18/Libft/wiki/ft_bzero)
-* memcpy
+* [ft_memcpy](https://github.com/stevenkim18/Libft/wiki/ft_memcpy)
 * memccpy
 * memmove
 * memchr
