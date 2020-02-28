@@ -26,5 +26,5 @@ str3: copy successful
 ~~~
 
 #### 참고
-https://modoocode.com/77
+https://modoocode.com/77<br>
 https://kldp.org/node/75686 --> unsigned char로 형 변환을 해야되는 이유
