@@ -6,7 +6,7 @@
 * [ft_memccpy](https://github.com/stevenkim18/Libft/wiki/ft_memccpy)
 * [ft_memmove](https://github.com/stevenkim18/Libft/wiki/ft_memmove) 
 * [ft_memchr](https://github.com/stevenkim18/Libft/wiki/ft_memchr)
-* memcmp
+* [ft_memcmp](https://github.com/stevenkim18/Libft/wiki/ft_memcmp)
 * strlen
 * strlcpy
 * strlcat
