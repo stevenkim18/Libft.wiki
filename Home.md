@@ -4,7 +4,7 @@
 * [ft_bzero](https://github.com/stevenkim18/Libft/wiki/ft_bzero)
 * [ft_memcpy](https://github.com/stevenkim18/Libft/wiki/ft_memcpy)
 * [ft_memccpy](https://github.com/stevenkim18/Libft/wiki/ft_memccpy)
-* memmove
+* [ft_memmove](https://github.com/stevenkim18/Libft/wiki/ft_memmove) 
 * memchr
 * memcmp
 * strlen
