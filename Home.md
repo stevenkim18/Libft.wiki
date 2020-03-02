@@ -8,7 +8,7 @@
 * [ft_memchr](https://github.com/stevenkim18/Libft/wiki/ft_memchr)
 * [ft_memcmp](https://github.com/stevenkim18/Libft/wiki/ft_memcmp)
 * [ft_strlen](https://github.com/stevenkim18/Libft/wiki/ft_strlen)
-* strlcpy
+* [ft_strlcpy](https://github.com/stevenkim18/Libft/wiki/ft_strlcpy)
 * strlcat
 * strchr
 * strrchr
