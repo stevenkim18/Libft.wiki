@@ -11,7 +11,7 @@
 * [ft_strlcpy](https://github.com/stevenkim18/Libft/wiki/ft_strlcpy)
 * [ft_strlcat](https://github.com/stevenkim18/Libft/wiki/ft_strlcat)
 * [ft_strchr](https://github.com/stevenkim18/Libft/wiki/ft_strchr)
-* strrchr
+* [ft_strrchr](https://github.com/stevenkim18/Libft/wiki/ft_strrchr)
 * strnstr
 * strncmp
 * atoi
