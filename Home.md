@@ -15,14 +15,14 @@
 * [ft_strnstr](https://github.com/stevenkim18/Libft/wiki/ft_strnstr)
 * [ft_strncmp](https://github.com/stevenkim18/Libft/wiki/ft_strncmp)
 * [ft_atoi](https://github.com/stevenkim18/Libft/wiki/ft_atoi)
-* isalpha
-* isdigit
-* isalnum
-* isascii
-* isprint
-* toupper
-* tolower
-
+* [ft_isalpha](https://github.com/stevenkim18/Libft/wiki/ft_isalpha)
+* [ft_isdigit](https://github.com/stevenkim18/Libft/wiki/ft_isdigit)
+* [ft_isalnum](https://github.com/stevenkim18/Libft/wiki/ft_isalnum)
+* [ft_isascii](https://github.com/stevenkim18/Libft/wiki/ft_isascii)
+* [ft_isprint](https://github.com/stevenkim18/Libft/wiki/ft_isprint)
+* [ft_toupper](https://github.com/stevenkim18/Libft/wiki/ft_toupper)
+* [ft_tolower](https://github.com/stevenkim18/Libft/wiki/ft_tolower)
+malloc 사용
 * calloc
 * strdup
 
