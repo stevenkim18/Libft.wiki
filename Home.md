@@ -13,7 +13,7 @@
 * [ft_strchr](https://github.com/stevenkim18/Libft/wiki/ft_strchr)
 * [ft_strrchr](https://github.com/stevenkim18/Libft/wiki/ft_strrchr)
 * [ft_strnstr](https://github.com/stevenkim18/Libft/wiki/ft_strnstr)
-* strncmp
+* [ft_strncmp](https://github.com/stevenkim18/Libft/wiki/ft_strncmp)
 * atoi
 * isalpha
 * isdigit
