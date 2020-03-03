@@ -26,6 +26,8 @@
 * calloc
 * strdup
 
+## 해더파일 관련 자료
+https://www.joinc.co.kr/w/Site/C/Documents/CprogramingForLinuxEnv/Ch12_module
 
 ## 테스트 github
 https://github.com/Caceresenzo/libft-war-machine-v2019
