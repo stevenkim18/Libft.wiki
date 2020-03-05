@@ -1,5 +1,5 @@
 ## part 1
-### 허용 함수 없음
+### 허용 함수 없음 (22개)
 * [ft_memset](https://github.com/stevenkim18/Libft/wiki/ft_memset)
 * [ft_bzero](https://github.com/stevenkim18/Libft/wiki/ft_bzero)
 * [ft_memcpy](https://github.com/stevenkim18/Libft/wiki/ft_memcpy)
@@ -22,10 +22,10 @@
 * [ft_isprint](https://github.com/stevenkim18/Libft/wiki/ft_isprint)
 * [ft_toupper](https://github.com/stevenkim18/Libft/wiki/ft_toupper)
 * [ft_tolower](https://github.com/stevenkim18/Libft/wiki/ft_tolower)
-### malloc 사용
+### malloc 사용 (2개)
 * calloc
 * strdup
-## part 2
+## part 2 (10개)
 * ft_substr
 * ft_strjoin
 * ft_strtrim
