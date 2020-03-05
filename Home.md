@@ -26,7 +26,7 @@
 * calloc
 * strdup
 ## part 2 (10개)
-* ft_substr
+* [ft_substr](https://github.com/stevenkim18/Libft/wiki/ft_substr)
 * ft_strjoin
 * ft_strtrim
 * ft_split
