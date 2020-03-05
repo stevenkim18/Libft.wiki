@@ -26,7 +26,16 @@
 * calloc
 * strdup
 ## part 2
-
+* ft_substr
+* ft_strjoin
+* ft_strtrim
+* ft_split
+* ft_itoa
+* ft_strmapi
+* ft_putchar_fd
+* ft_putstr_fd
+* ft_putendl_fd
+* ft_putnbr_fd
 ## 해더파일 관련 자료
 https://www.joinc.co.kr/w/Site/C/Documents/CprogramingForLinuxEnv/Ch12_module
 
