@@ -36,6 +36,17 @@
 * ft_putstr_fd
 * ft_putendl_fd
 * ft_putnbr_fd
+
+## 보너스 (9개)
+* ft_lstnew
+* ft_lstadd_front
+* ft_lstsize
+* ft_lstlast
+* ft_lstadd_back
+* ft_lstdelone
+* ft_lstclear
+* ft_lstiter
+* ft_lstmap
 ## 해더파일 관련 자료
 https://www.joinc.co.kr/w/Site/C/Documents/CprogramingForLinuxEnv/Ch12_module
 
