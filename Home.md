@@ -44,7 +44,7 @@
 * ft_lstlast
 * [ft_lstadd_back](https://github.com/stevenkim18/Libft/wiki/ft_lstadd_back)
 * ft_lstdelone
-* ft_lstclear
+* [ft_lstclear](https://github.com/stevenkim18/Libft/wiki/ft_lstclear)
 * ft_lstiter
 * ft_lstmap
 ## 해더파일 관련 자료
