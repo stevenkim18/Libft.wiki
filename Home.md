@@ -32,7 +32,7 @@
 * [ft_split](https://github.com/stevenkim18/Libft/wiki/ft_split)
 * [ft_itoa](https://github.com/stevenkim18/Libft/wiki/ft_itoa)
 * ft_strmapi
-* ft_putchar_fd
+* [ft_putchar_fd](https://github.com/stevenkim18/Libft/wiki/ft_putchar_fd)
 * ft_putstr_fd
 * ft_putendl_fd
 * ft_putnbr_fd
