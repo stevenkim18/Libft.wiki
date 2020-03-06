@@ -23,14 +23,14 @@
 * [ft_toupper](https://github.com/stevenkim18/Libft/wiki/ft_toupper)
 * [ft_tolower](https://github.com/stevenkim18/Libft/wiki/ft_tolower)
 ### malloc 사용 (2개)
-* calloc
-* strdup
+* [ft_calloc](https://github.com/stevenkim18/Libft/wiki/ft_calloc)
+* [ft_strdup](https://github.com/stevenkim18/Libft/wiki/ft_strdup)
 ## part 2 (10개)
 * [ft_substr](https://github.com/stevenkim18/Libft/wiki/ft_substr)
 * [ft_strjoin](https://github.com/stevenkim18/Libft/wiki/ft_subjoin)
 * [ft_strtrim](https://github.com/stevenkim18/Libft/wiki/ft_subtrim)
 * [ft_split](https://github.com/stevenkim18/Libft/wiki/ft_split)
-* ft_itoa
+* [ft_itoa](https://github.com/stevenkim18/Libft/wiki/ft_itoa)
 * ft_strmapi
 * ft_putchar_fd
 * ft_putstr_fd
