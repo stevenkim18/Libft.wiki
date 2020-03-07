@@ -33,9 +33,9 @@
 * [ft_itoa](https://github.com/stevenkim18/Libft/wiki/ft_itoa)
 * [ft_strmapi](https://github.com/stevenkim18/Libft/wiki/ft_strmapi)
 * [ft_putchar_fd](https://github.com/stevenkim18/Libft/wiki/ft_putchar_fd)
-* ft_putstr_fd
-* ft_putendl_fd
-* ft_putnbr_fd
+* [ft_putstr_fd](https://github.com/stevenkim18/Libft/wiki/ft_putstr_fd)
+* [ft_putendl_fd](https://github.com/stevenkim18/Libft/wiki/ft_putendl_fd)
+* [ft_putnbr_fd](https://github.com/stevenkim18/Libft/wiki/ft_putnbr_fd)
 
 ## 보너스 (9개)
 * ft_lstnew
