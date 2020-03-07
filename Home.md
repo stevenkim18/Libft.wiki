@@ -38,15 +38,15 @@
 * [ft_putnbr_fd](https://github.com/stevenkim18/Libft/wiki/ft_putnbr_fd)
 
 ## 보너스 (9개)
-* ft_lstnew
+* [ft_lstnew](https://github.com/stevenkim18/Libft/wiki/ft_lstnew)
 * [ft_lstadd_front](https://github.com/stevenkim18/Libft/wiki/ft_lstadd_front)
-* ft_lstsize
-* ft_lstlast
+* [ft_lstsize](https://github.com/stevenkim18/Libft/wiki/ft_lstsize)
+* [ft_lstlast](https://github.com/stevenkim18/Libft/wiki/ft_lstlast)
 * [ft_lstadd_back](https://github.com/stevenkim18/Libft/wiki/ft_lstadd_back)
-* ft_lstdelone
+* [ft_lstdelone](https://github.com/stevenkim18/Libft/wiki/ft_lstdelone)
 * [ft_lstclear](https://github.com/stevenkim18/Libft/wiki/ft_lstclear)
-* ft_lstiter
-* ft_lstmap
+* [ft_lstiter](https://github.com/stevenkim18/Libft/wiki/ft_lstiter)
+* [ft_lstmap](https://github.com/stevenkim18/Libft/wiki/ft_lstmap)
 ## 해더파일 관련 자료
 https://www.joinc.co.kr/w/Site/C/Documents/CprogramingForLinuxEnv/Ch12_module
 
