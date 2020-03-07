@@ -27,7 +27,7 @@
 * [ft_strdup](https://github.com/stevenkim18/Libft/wiki/ft_strdup)
 ## part 2 (10개)
 * [ft_substr](https://github.com/stevenkim18/Libft/wiki/ft_substr)
-* [ft_strjoin](https://github.com/stevenkim18/Libft/wiki/ft_subjoin)
+* [ft_strjoin](https://github.com/stevenkim18/Libft/wiki/ft_strjoin)
 * [ft_strtrim](https://github.com/stevenkim18/Libft/wiki/ft_subtrim)
 * [ft_split](https://github.com/stevenkim18/Libft/wiki/ft_split)
 * [ft_itoa](https://github.com/stevenkim18/Libft/wiki/ft_itoa)
