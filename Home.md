@@ -31,7 +31,7 @@
 * [ft_strtrim](https://github.com/stevenkim18/Libft/wiki/ft_subtrim)
 * [ft_split](https://github.com/stevenkim18/Libft/wiki/ft_split)
 * [ft_itoa](https://github.com/stevenkim18/Libft/wiki/ft_itoa)
-* ft_strmapi
+* [ft_strmapi](https://github.com/stevenkim18/Libft/wiki/ft_strmapi)
 * [ft_putchar_fd](https://github.com/stevenkim18/Libft/wiki/ft_putchar_fd)
 * ft_putstr_fd
 * ft_putendl_fd
